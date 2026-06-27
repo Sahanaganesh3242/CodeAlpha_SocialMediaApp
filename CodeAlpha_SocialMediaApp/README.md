@@ -47,10 +47,4 @@ CodeAlpha_SocialMediaApp/
 │   ├── css/style.css  # Styling
 │   └── js/app.js      # Frontend logic (auth, feed, profile, etc.)
 └── database.json      # Auto-created on first run (stores all data)
-```
-
-## Notes for Submission
-- Push this folder to a GitHub repo named **CodeAlpha_SocialMediaApp**
-- Record a short video walking through registration, posting, liking, commenting, and following
-- Share the GitHub repo link in your LinkedIn post tagging @CodeAlpha
-- Submit the repo link via the official Submission Form
+``
